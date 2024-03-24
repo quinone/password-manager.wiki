@@ -1,6 +1,8 @@
 Welcome to the password-manager wiki!
 
-Password-manager is being developed as the capstone project for our Cybersecurity and Software Development course. 
+Password-manager is being developed as the capstone project for our Cybersecurity and Software Development course. We aim to create a secure application for storing a users passwords. 
+
+The development steps will be documented here in the wiki.
 
 ## Objectives
 - **Enhance Security and Privacy:**
