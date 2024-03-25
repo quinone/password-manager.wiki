@@ -1,2 +1,2 @@
 - [User Stories](https://github.com/quinone/password-manager/wiki/User-Stories)
-- [Issues & Pull Request Workflow](https://github.com/quinone/password-manager/wiki/Working-in-a-group-on-GitHub-Workflow)
+- [Issues, Branches, & Pull Requests Workflow](https://github.com/quinone/password-manager/wiki/Working-in-a-group-on-GitHub-Workflow)
