@@ -20,3 +20,4 @@ This page contains a list of user stories in the form of
 1. As a user, I want the option to import my passwords from files or browsers to consolidate them and lessen my potential attack surface.
 1. As a user, I want the password management application to assess the strength of my passwords and provide suggestions for improvement.
 1. As a user, I want the password management application to comply with privacy regulations and industry security standards, ensuring the protection of my sensitive information.
+1. As a user, I want my email and login details to be removed if I don't confirm my email in a timely manner.
