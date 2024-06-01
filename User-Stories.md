@@ -3,10 +3,10 @@
 This page contains a list of user stories in the form of
 "As a [type of user], I want [goal] so that [reason]."
 
-1. As a user, I want to be able to create an account with a unique email address and a strong, secure password so that I can access the password management application securely.
-1. As a user, I want to log in using my registered email and password to access my password vault securely.
+1. ~~As a user, I want to be able to create an account with a unique email address and a strong, secure password so that I can access the password management application securely.~~
+1. ~~As a user, I want to log in using my registered email and password to access my password vault securely.~~
 1. As a user, I want the option to reset my password if I forget it, ensuring a secure recovery process via email verification or security questions.
-1. As a user, I want the ability to add new passwords to my vault, including fields for the website URL, username, and notes.
+1. ~~As a user, I want the ability to add new passwords to my vault, including fields for the website URL, username, and notes.~~
 1. As a user, I want to search for specific passwords within my vault using keywords or filters to quickly locate the information I need.
 1. As a user, I want to generate strong, random passwords for new accounts to enhance the security of my credentials.
 1. As a user, I want the option to enable Multi1.Factor Authentication (MFA) to add an extra layer of security to my account.
